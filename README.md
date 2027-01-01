@@ -28,13 +28,36 @@ Agent Skills 形式（`SKILL.md` に YAML フロントマターを持つフォ�
 
 ## もっと使いたい方へ（有料版 Complete Pack）
 
-無料版は better-* のうち3件分です。残り5件（better-typography／better-layout／better-motion／better-interface／better-ui）の実作サンプルは本パック用に新規制作したものを含め、全14スキル＋運用テンプレート＋12か月更新保証をまとめた買い切りパックを BOOTH で販売しています。
+無料版は better-* のうち3件分です。残り5件（better-typography／better-layout／better-motion／better-interface／better-ui）の実作サンプルは本パック用に新規制作したものを含め、全14スキル＋運用テンプレート＋12か月更新保証をまとめた買い切りパック「better-skills Complete Pack」を販売しています。
 
-- **better-skills Complete Pack**（BOOTH・裏方ラボ）: https://kiroku-labo.booth.pm/items/9543975
+購入先：
+
+- **BOOTH**（裏方ラボ）: https://kiroku-labo.booth.pm/items/9543975
   創業価格 ¥4,980（通常価格 ¥7,800、買い切り・サブスクではありません）
-- 中身：better-* 全8件（全件に実作サンプル）／自前オリジナル6件（公開リポジトリには無いスキル）／エージェント別セットアップ手順・導入チェックリスト・カスタマイズ用ワークシート／日本語ガイド完全版／購入日から12か月の更新保証（13か月目以降も購入済みファイルはそのまま使えます）
+- **Whop**（Urakata Labo）: https://whop.com/urakata-labo/better-skillscompletepack/
+  発売価格 $49（通常価格 $79、買い切り）
+- **Hotmart**（R$97）でも近日販売予定です。
+
+中身：better-* 全8件（全件に実作サンプル）／自前オリジナル6件（画像プロンプト、多パネル画像セット、three.js 生物ディテール、セキュリティのベストプラクティス、脅威モデリング、ゲームスタジオ。公開リポジトリには無いスキル）／エージェント別セットアップ手順・導入チェックリスト・カスタマイズ用ワークシート／日本語ガイド完全版／購入日から12か月の更新保証（13か月目以降も購入済みファイルはそのまま使えます）
 
 原典スキル自体は無料で入手できます。有料版の対価は、実作サンプル・未公開の自前スキル・運用テンプレート・12か月の更新に対してです。
+
+### Complete Pack (paid version, in English)
+
+This free package contains 3 of the 8 better-* skills. The paid **better-skills Complete Pack** (one-time purchase, not a subscription; 12 months of updates included) contains:
+
+- All 8 better-* skills, each with worked before/after samples written for this pack
+- 6 original skills not published on GitHub: first-shot image prompting, multi-panel image sets, three.js creature detailing, security best practices, security threat modeling, and a game studio workflow
+- Operations templates: per-agent setup guides, an installation checklist, and a customization worksheet
+- Full guides in Japanese and English
+
+Where to buy:
+
+- **BOOTH** (¥4,980 launch price; regular ¥7,800): https://kiroku-labo.booth.pm/items/9543975
+- **Whop** ($49 launch price; regular $79): https://whop.com/urakata-labo/better-skillscompletepack/
+- Also coming soon to **Hotmart** (R$97).
+
+Honest note: the original better-* skill files themselves are free under the MIT license. The paid pack charges for the worked samples, the unpublished original skills, the operations templates, and 12 months of updates.
 
 ## ライセンスと出典
 
