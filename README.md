@@ -36,7 +36,7 @@ Agent Skills 形式（`SKILL.md` に YAML フロントマターを持つフォ�
   創業価格 ¥4,980（通常価格 ¥7,800、買い切り・サブスクではありません）
 - **Whop**（Urakata Labo）: https://whop.com/urakata-labo/better-skillscompletepack/
   発売価格 $49（通常価格 $79、買い切り）
-- **Hotmart**（R$97）でも近日販売予定です。
+- **Hotmart**（R$97）: https://go.hotmart.com/N109336740M
 
 中身：better-* 全8件（全件に実作サンプル）／自前オリジナル6件（画像プロンプト、多パネル画像セット、three.js 生物ディテール、セキュリティのベストプラクティス、脅威モデリング、ゲームスタジオ。公開リポジトリには無いスキル）／エージェント別セットアップ手順・導入チェックリスト・カスタマイズ用ワークシート／日本語ガイド完全版／購入日から12か月の更新保証（13か月目以降も購入済みファイルはそのまま使えます）
 
@@ -55,7 +55,7 @@ Where to buy:
 
 - **BOOTH** (¥4,980 launch price; regular ¥7,800): https://kiroku-labo.booth.pm/items/9543975
 - **Whop** ($49 launch price; regular $79): https://whop.com/urakata-labo/better-skillscompletepack/
-- Also coming soon to **Hotmart** (R$97).
+- **Hotmart** (R$97): https://go.hotmart.com/N109336740M
 
 Honest note: the original better-* skill files themselves are free under the MIT license. The paid pack charges for the worked samples, the unpublished original skills, the operations templates, and 12 months of updates.
 
